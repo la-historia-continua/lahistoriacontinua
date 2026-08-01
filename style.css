@@ -1,0 +1,64 @@
+/* -----------------------------
+   LA HISTORIA CONTINÚA
+   Proyecto familiar
+   Versión 1.1 - Bienvenidos a Casa
+--------------------------------*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family:Georgia, "Times New Roman", serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.contenedor{
+    max-width:700px;
+}
+
+h1{
+
+    font-size:3rem;
+
+    letter-spacing:6px;
+
+    margin-bottom:25px;
+
+    font-weight:normal;
+}
+
+.subtitulo{
+
+    color:#d6c28d;
+
+    font-size:1.2rem;
+
+    margin-bottom:40px;
+
+    font-style:italic;
+}
+
+.frase{
+
+    margin-top:45px;
+
+    color:#bbbbbb;
+
+    letter-spacing:2px;
+
+    font-size:1rem;
+}
